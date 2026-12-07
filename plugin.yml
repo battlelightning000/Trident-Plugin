@@ -1,0 +1,5 @@
+name: GreatBlueTridentBuffs
+version: 1.0.0
+main: com.custom.tridentbuffs.GreatBlueTridentBuffs
+api-version: '26.3'
+description: Great Blue's Trident rework for Paper 26.3
